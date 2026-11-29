@@ -1,6 +1,6 @@
 # Email SMTP/IMAP
 
-Search and read messages, send email, reply or forward, update flags and folders, and switch between named accounts from Claude Code. The plugin starts Sami Halawa's open source **email-smtp-imap-mcp 2.2.2** server on your computer using the standard MCP stdio transport. It connects directly to the SMTP and IMAP providers you configure.
+Search and read messages, send email, reply or forward, update flags and folders, and switch between named accounts from Claude Code. The plugin starts the open-source **email-smtp-imap-mcp 2.2.2** server on your computer using the standard MCP stdio transport. It connects directly to the SMTP and IMAP providers you configure.
 
 ## Requirements and setup
 
@@ -43,7 +43,7 @@ The server exposes six tools: `accounts_list`, `emails_find`, `emails_modify`, `
 
 ## Data and credentials
 
-This section is the privacy policy for the Email SMTP/IMAP plugin published by Sami Halawa.
+This section is the privacy policy for the Email SMTP/IMAP plugin published by Agents AI Ltd.
 
 The account JSON is marked as a sensitive plugin configuration field and is passed to the local server process as `EMAIL_ACCOUNTS_JSON`. The optional default account name is ordinary configuration. Do not put real passwords in repository files, public issues or chat messages.
 
@@ -55,4 +55,4 @@ Your selected SMTP and IMAP providers handle and store mail and normal mailbox c
 
 ## Project and support
 
-Plugin version **1.0.0** launches the existing server version **2.2.2**; installing it does not alter that published package. Source code, configuration guidance, release artifacts and licence materials are available in the [project repository](https://github.com/samihalawa/email-smtp-imap-mcp). Contact [Sami Halawa](mailto:sami@samihalawa.com) or use the [issue tracker](https://github.com/samihalawa/email-smtp-imap-mcp/issues) for support, without including credentials or private messages. The plugin is distributed under the included MIT licence.
+Plugin version **1.0.1** launches the existing server version **2.2.2**; installing it does not alter that published package. Source code, configuration guidance, release artifacts and licence materials are available in the [project repository](https://github.com/samihalawa/email-smtp-imap-mcp). Contact [plugin support](mailto:sami@samihalawa.com) or use the [issue tracker](https://github.com/samihalawa/email-smtp-imap-mcp/issues) for support, without including credentials or private messages. The plugin is distributed under the included MIT licence.
