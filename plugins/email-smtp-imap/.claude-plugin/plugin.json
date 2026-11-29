@@ -1,10 +1,10 @@
 {
   "name": "email-smtp-imap",
   "displayName": "Email SMTP/IMAP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search, read, send, reply to and organise email across your own SMTP and IMAP accounts.",
   "author": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "sami@samihalawa.com",
     "url": "https://samihalawa.com"
   },
